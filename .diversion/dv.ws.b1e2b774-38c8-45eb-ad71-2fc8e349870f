@@ -1,0 +1,15 @@
+{
+  "WorkspaceID": "dv.ws.b1e2b774-38c8-45eb-ad71-2fc8e349870f",
+  "RepoID": "dv.repo.d38cd52a-6b36-49ed-9c23-c0e471f9e728",
+  "Path": "/Users/viviansanchez/Downloads/juego",
+  "AccountID": "Google_101774695673881828614",
+  "BranchID": "dv.branch.1",
+  "BranchName": "main",
+  "CommitID": "dv.commit.3",
+  "Paused": false,
+  "ShouldDownload": false,
+  "RepoName": "juego",
+  "ReadOnly": false,
+  "DigestMethod": "sha1",
+  "OrganizationTier": "EDUCATION"
+}
